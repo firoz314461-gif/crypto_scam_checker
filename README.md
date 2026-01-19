@@ -1,0 +1,1 @@
+# crypto_scam_checker
